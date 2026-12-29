@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { AnimatePresence } from 'motion/react'
 import * as m from 'motion/react-m'
-import logo from '../../../assets/image 4.png'
+import logo from '../../../assets/image 4.jpg'
 
 const links = [
   { label: 'How it works', href: '#how-it-works' },
